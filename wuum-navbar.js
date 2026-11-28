@@ -28,6 +28,25 @@ header.header-transparent > nav.navbar .dropdown-menu .dropdown-item:focus-visib
   background-color: #F7D2A3 !important;
   color: #6A291F !important;
 }
+/* Account menu on the far right */
+header > nav.navbar > .container > ul.nav.ms-auto .dropdown-menu {
+  width: max-content;
+  min-width: min(220px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  padding: 6px;
+}
+
+header > nav.navbar > .container > ul.nav.ms-auto .dropdown-item {
+  padding: 8px 12px;
+  text-align: left;
+  white-space: normal;
+}
+
+/* Initials badge */
+header > nav.navbar > .container > ul.nav.ms-auto .avatar {
+  background-color: #F7D2A3 !important;
+  color: #6A291F !important;
+}
 
 header.header-transparent .navbar-brand img {
   display: block;
