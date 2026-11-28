@@ -61,7 +61,7 @@ header.header-transparent .navbar-brand img {
       margin: 0 !important;
       padding: 8px 20px;
       border-radius: 0 !important;
-      background-color: #732006 !important;
+      background-color: rgb(106 41 31 / 85%) !important;
     }
 
      `;
