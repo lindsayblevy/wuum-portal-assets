@@ -193,6 +193,39 @@
     }
 
   updateInitialsBadge();
+    style.textContent += `
+    @media (max-width: 575.98px) {
+      header.header-transparent:has(> nav.navbar) {
+        position: relative !important;
+        inset: auto !important;
+        margin-bottom: 0 !important;
+      }
+
+      header > nav.navbar {
+        position: relative !important;
+        inset: auto !important;
+      }
+
+      header > nav.navbar > .container {
+        height: 60px !important;
+        min-height: 60px !important;
+        padding: 6px 14px !important;
+      }
+
+      header > nav.navbar .navbar-brand img.navbar-brand-item {
+        height: 42px !important;
+      }
+
+      header > nav.navbar button#profileDropdown.avatar {
+        width: 32px !important;
+        height: 32px !important;
+      }
+
+      header > nav.navbar button#profileDropdown > .wuum-initials-label {
+        font-size: 13px !important;
+      }
+    }
+  `;
 
   style.textContent += `
     #t-wrapper main.flex-grow-1.mobile-padding {
