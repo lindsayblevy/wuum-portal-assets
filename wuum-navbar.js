@@ -88,8 +88,9 @@
       background: #e8c8a3 !important;
     }
 
+    /* Black initials badge with peach lettering */
     header nav.navbar img.avatar-img[src*="/getAvatar/1426192822"] {
-      content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f3dabb'/%3E%3Ctext x='50' y='51' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-size='38' font-weight='600' fill='%236a291f'%3ELL%3C/text%3E%3C/svg%3E");
+      content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23000000'/%3E%3Ctext x='50' y='51' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-size='38' font-weight='600' fill='%23f3dabb'%3ELL%3C/text%3E%3C/svg%3E");
     }
 
     @media (min-width: 1200px) {
