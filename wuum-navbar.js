@@ -43,9 +43,9 @@ header > nav.navbar > .container > ul.nav.ms-auto .dropdown-item {
 }
 
 /* Initials badge */
-header > nav.navbar > .container > ul.nav.ms-auto .avatar {
-  background-color: #F7D2A3 !important;
-  color: #6A291F !important;
+header > nav.navbar > .container > ul.nav.ms-auto
+img.avatar-img[src*="/getAvatar/1426192822"] {
+  filter: sepia(1) saturate(1.7) hue-rotate(345deg);
 }
 
 header.header-transparent .navbar-brand img {
