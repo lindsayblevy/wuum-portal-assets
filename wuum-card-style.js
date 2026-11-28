@@ -13,7 +13,7 @@
     }
 
     .wuum-cover-title {
-      transform: translateY(24px);
+      transform: translateY(38px);
     }
   `;
 
