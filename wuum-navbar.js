@@ -89,31 +89,29 @@
     }
 
     /* Black initials badge with peach lettering */
-     /* Black initials badge with peach lettering */
-header nav.navbar button#profileDropdown
-div:has(> img.avatar-img[src*="/getAvatar/1426192822"]) {
-  position: relative;
-  background: #000 !important;
-}
+    header nav.navbar button#profileDropdown:has(> .wuum-initials-label) {
+      position: relative !important;
+      background: #000 !important;
+    }
 
-header nav.navbar button#profileDropdown
-img.avatar-img[src*="/getAvatar/1426192822"] {
-  display: block;
-  opacity: 0;
-}
+    header nav.navbar button#profileDropdown:has(> .wuum-initials-label)
+    img.avatar-img[src*="/getAvatar/1426192822"] {
+      opacity: 0 !important;
+    }
 
-header nav.navbar button#profileDropdown
-div:has(> img.avatar-img[src*="/getAvatar/1426192822"])::after {
-  content: "LL" !important;
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  display: grid !important;
-  place-items: center;
-  color: #f3dabb !important;
-  font: 600 1rem/1 Arial, sans-serif;
-  pointer-events: none;
-}
+    header nav.navbar button#profileDropdown > .wuum-initials-label {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      border-radius: inherit;
+      background: #000;
+      color: #f3dabb !important;
+      font: 600 16px/1 Arial, sans-serif;
+      pointer-events: none;
+    }
+
     @media (min-width: 1200px) {
       header > nav.navbar {
         height: auto !important;
@@ -176,4 +174,32 @@ div:has(> img.avatar-img[src*="/getAvatar/1426192822"])::after {
   `;
 
   if (!style.isConnected) document.head.appendChild(style);
+
+  function updateInitialsBadge() {
+    const avatars = document.querySelectorAll(
+      'header nav.navbar button#profileDropdown img.avatar-img[src*="/getAvatar/1426192822"]'
+    );
+
+    for (const avatar of avatars) {
+      const button = avatar.closest("button");
+      if (button.querySelector(":scope > .wuum-initials-label")) continue;
+
+      const label = document.createElement("span");
+      label.className = "wuum-initials-label";
+      label.textContent = "LL";
+      label.setAttribute("aria-hidden", "true");
+      button.appendChild(label);
+    }
+  }
+
+  updateInitialsBadge();
+
+  if (!style.dataset.badgeObserver) {
+    const observer = new MutationObserver(updateInitialsBadge);
+    observer.observe(document.documentElement, {
+      childList: true,
+      subtree: true
+    });
+    style.dataset.badgeObserver = "active";
+  }
 })();
