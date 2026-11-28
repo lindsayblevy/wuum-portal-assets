@@ -5,6 +5,9 @@
     header.header-transparent > nav.navbar {
       padding: 0 !important;
     }
+    header.header-transparent > nav.navbar .nav-link {
+  color: #F7D2A3 !important;
+}
 
     header.header-transparent > nav.navbar > .container {
       width: 100%;
