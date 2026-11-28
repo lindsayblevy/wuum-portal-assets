@@ -100,13 +100,13 @@
     /* Desktop: centered logo above the links, account at right */
     @media (min-width: 1200px) {
       header > nav.navbar > .container {
-        display: grid !important;
-        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-        grid-template-rows: auto auto;
-        row-gap: 4px !important;
-        height: auto !important;
-        padding-block: 16px 24px;
-      }
+      min-height: 0 !important;
+      grid-template-rows: max-content max-content;
+      align-content: start;
+      row-gap: 2px !important;
+      padding-block: 12px 16px !important;
+      background: linear-gradient(180deg, #a43e00, #6a291f) !important;
+}
 
       header > nav.navbar > .container > .navbar-brand {
         grid-area: 1 / 2;
