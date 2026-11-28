@@ -15,7 +15,7 @@
       margin: 0 !important;
       padding: 8px 20px;
       border-radius: 0 !important;
-      background-color: #6A291F !important;
+      background-color: #732006 !important;
     }
 
     header.header-transparent .navbar-brand img {
