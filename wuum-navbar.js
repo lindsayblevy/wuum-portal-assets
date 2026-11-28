@@ -162,8 +162,11 @@ header nav.navbar button#profileDropdown:has(
       }
 
       header > nav.navbar > .container > ul.nav.ms-auto {
-        grid-area: 1 / 3 !important;
+        grid-area: 1 / 3 / 3 / 4 !important;
+        align-self: center;
         justify-self: end;
+        position: relative;
+        z-index: 1;
       }
     }
 
