@@ -46,12 +46,7 @@ header.header-transparent .navbar-brand img {
       background-color: #732006 !important;
     }
 
-    header.header-transparent .navbar-brand img {
-      height: 48px !important;
-      max-height: none !important;
-      width: auto !important;
-    }
-  `;
+     `;
 
   document.head.appendChild(style);
 })();
