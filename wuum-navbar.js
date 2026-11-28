@@ -159,6 +159,15 @@
     align-self: start;
   }
 }
+@media (min-width: 1200px) {
+  header > nav.navbar > .container {
+    padding-block-end: 10px !important;
+  }
+
+  header > nav.navbar > .container > .navbar-collapse .nav-link {
+    padding-block: 4px !important;
+  }
+}
   `;
 
   if (!style.isConnected) document.head.appendChild(style);
