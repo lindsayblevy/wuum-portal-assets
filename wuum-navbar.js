@@ -30,8 +30,8 @@ header.header-transparent > nav.navbar .dropdown-menu .dropdown-item:focus-visib
 }
 /* Account menu on the far right */
 header > nav.navbar > .container > ul.nav.ms-auto .dropdown-menu {
-  width: max-content;
-  min-width: min(220px, calc(100vw - 32px));
+  width: 248px;
+  min-width: 0;
   max-width: calc(100vw - 32px);
   padding: 6px;
 }
