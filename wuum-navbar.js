@@ -193,6 +193,9 @@
   }
 
   updateInitialsBadge();
+  #t-wrapper main.flex-grow-1.mobile-padding {
+  background-color: #f3dabb !important;
+}
 
   if (!style.dataset.badgeObserver) {
     const observer = new MutationObserver(updateInitialsBadge);
