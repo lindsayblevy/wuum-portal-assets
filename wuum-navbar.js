@@ -42,12 +42,10 @@ header > nav.navbar > .container > ul.nav.ms-auto .dropdown-item {
   white-space: normal;
 }
 
-header > nav.navbar > .container > ul.nav.ms-auto .dropdown-menu {
-  --bs-body-color: #000;
-  --bs-emphasis-color: #000;
-  --bs-dropdown-color: #000;
-  --bs-dropdown-link-color: #000;
-  color: #000;
+header > nav.navbar > .container > ul.nav.ms-auto .dropdown-menu,
+header > nav.navbar > .container > ul.nav.ms-auto .dropdown-menu
+  :is(a, button, span, div, p, small, strong, h1, h2, h3, h4, h5, h6) {
+  color: #000 !important;
 }
 
 header > nav.navbar > .container > ul.nav.ms-auto
