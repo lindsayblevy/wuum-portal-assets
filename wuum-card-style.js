@@ -2,10 +2,17 @@
   const style = document.createElement("style");
 
   style.textContent = `
-    .wuum-photo-card p.card-text {
+    .wuum-cover-title,
+    .wuum-cover-title :is(h1, h2, h3, h4, h5, h6, p) {
       color: #F7D2A3;
-      font-family: "Avenir Next", sans-serif;
+      font-family: "Avenir Next", Arial, sans-serif;
       font-weight: 700;
+      font-size: clamp(2.5rem, 7vw, 6rem);
+      line-height: 1;
+      text-align: center;
+    }
+
+    .wuum-cover-title {
       transform: translateY(24px);
     }
   `;
