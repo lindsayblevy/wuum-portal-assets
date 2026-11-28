@@ -138,6 +138,27 @@
         transform: translate(-50%, -50%);
       }
     }
+    @media (min-width: 1200px) {
+  header > nav.navbar,
+  header > nav.navbar > .container {
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  header > nav.navbar > .container {
+    min-height: 190px;
+    grid-template-rows: auto auto;
+    padding-bottom: 24px !important;
+    background: linear-gradient(180deg, #a43e00, #6a291f) !important;
+  }
+
+  header > nav.navbar > .container > .navbar-collapse {
+    position: relative !important;
+    inset: auto !important;
+    margin-top: 0 !important;
+    align-self: start;
+  }
+}
   `;
 
   if (!style.isConnected) document.head.appendChild(style);
