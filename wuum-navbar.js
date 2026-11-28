@@ -190,12 +190,15 @@
       label.setAttribute("aria-hidden", "true");
       button.appendChild(label);
     }
-  }
+    }
 
   updateInitialsBadge();
-  #t-wrapper main.flex-grow-1.mobile-padding {
-  background-color: #f3dabb !important;
-}
+
+  style.textContent += `
+    #t-wrapper main.flex-grow-1.mobile-padding {
+      background-color: #bf7756 !important;
+    }
+  `;
 
   if (!style.dataset.badgeObserver) {
     const observer = new MutationObserver(updateInitialsBadge);
