@@ -196,7 +196,7 @@
 
   style.textContent += `
     #t-wrapper main.flex-grow-1.mobile-padding {
-      background-color: #bf7756 !important;
+      background-color: #6a291f !important;
     }
   `;
 
