@@ -68,6 +68,10 @@ header.header-transparent .navbar-brand img {
   max-width: none !important;
 }
 
+header > nav.navbar .navbar-brand {
+  margin-inline-start: 12px !important;
+}
+
     header.header-transparent > nav.navbar > .container {
       width: 100%;
       max-width: none;
