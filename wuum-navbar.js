@@ -9,7 +9,6 @@
       --wuum-peach: #f3dabb;
       --wuum-burgundy: #6a291f;
       padding: 0 !important;
-      background: linear-gradient(180deg, #a43e00, #6a291f) !important;
     }
 
     header > nav.navbar > .container {
@@ -20,7 +19,7 @@
       margin: 0 !important;
       padding: 12px 24px;
       border-radius: 0 !important;
-      background: transparent !important;
+      background: linear-gradient(180deg, #a43e00, #6a291f) !important;
     }
 
     /* Larger logo */
@@ -105,7 +104,8 @@
         grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
         grid-template-rows: auto auto;
         row-gap: 4px !important;
-        padding-block: 16px 10px;
+        height: auto !important;
+        padding-block: 16px 24px;
       }
 
       header > nav.navbar > .container > .navbar-brand {
